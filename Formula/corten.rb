@@ -1,8 +1,8 @@
 class Corten < Formula
   desc "Command-line utility"
   homepage "https://forge.akinus21.com/akinus/corten"
-  url "https://forge.akinus21.com/akinus/corten/releases/download/v0.0.17/corten"
-  version "0.0.17"
+  url "https://forge.akinus21.com/akinus/corten/releases/download/v0.0.16/corten"
+  version "0.0.16"
   sha256 "60c3e7300ae212afabefe661c1b85b09f9e9ad11f2e8963393634cd9f3556b97"
   license "MIT"
 
