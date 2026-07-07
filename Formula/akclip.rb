@@ -1,14 +1,14 @@
 class Akclip < Formula
   desc "Command-line utility"
   homepage "https://forge.akinus21.com/akinus/akclip"
-  url "https://forge.akinus21.com/akinus/akclip/releases/download/v0.1.30/akclip-v0.1.30"
-  version "0.1.30"
-  sha256 "2f1e8295871f7f277f5c4987645bf08ae5462542bfc0365eba7e7cf562be4c51"
+  url "https://forge.akinus21.com/akinus/akclip/releases/download/v0.1.32/akclip-v0.1.32"
+  version "0.1.32"
+  sha256 "d2de05a33310d9a3e6c8d71f28659749a0f668e17ab3f5e636b87a8efbc4c1fe"
   license "MIT"
 
   bottle do
-    root_url "https://forge.akinus21.com/akinus/akclip/releases/download/v0.1.30"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "73f8afd6e94d8ad8bfffffa40bd2404be11d2fb130fe06e179d60aa85ce91ddf"
+    root_url "https://forge.akinus21.com/akinus/akclip/releases/download/v0.1.32"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "adf286fb531f0347226d7ddff18c41f9970697a87d3d946773c262a2c792b824"
     sha256 cellar: :any_skip_relocation, arm64_linux:  "1fc12ff932eaf2310152165b00a338b1ecb756d2db365dfc73a2c0c5d9bd07cc"
   end
 
