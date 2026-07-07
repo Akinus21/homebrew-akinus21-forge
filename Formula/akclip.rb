@@ -8,7 +8,7 @@ class Akclip < Formula
 
   bottle do
     root_url "https://forge.akinus21.com/akinus/akclip/releases/download/v0.1.32"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "aafb55b68590eec39af65b95190fb4e06a88746f864ae054ffb99fd7bfc243bc"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "6e8152e0387dc968834edd1eda354051f3954ea0275d418e0430c47ec877feea"
     sha256 cellar: :any_skip_relocation, arm64_linux:  "1fc12ff932eaf2310152165b00a338b1ecb756d2db365dfc73a2c0c5d9bd07cc"
   end
 
