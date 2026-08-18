@@ -1,14 +1,14 @@
 class Anvil < Formula
   desc "Modular CLI tool runner with module registry"
   homepage "https://forge.akinus21.com/akinus/anvil"
-  url "https://forge.akinus21.com/akinus/anvil/releases/download/v0.0.61/anvil-v0.0.61"
-  version "0.0.61"
-  sha256 "42fde51b8508795113559bc4828a000cc1eb28206c6438a5a9c31978fa1f7a8e"
+  url "https://forge.akinus21.com/akinus/anvil/releases/download/v0.0.62/anvil-v0.0.62"
+  version "0.0.62"
+  sha256 "8e97fb816282e7acd74d0f07146eb32b33cd8c09ecb18bf1074d55109a110349"
   license "MIT"
 
   bottle do
-    root_url "https://forge.akinus21.com/akinus/anvil/releases/download/v0.0.61"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "8199e8d00b31ff4bd6d5468a9e8ede54f1b9a0393ef4837ad05c8009115348c8"
+    root_url "https://forge.akinus21.com/akinus/anvil/releases/download/v0.0.62"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "44b564836970a49635dc7debe196a1e8f40ee0a29414f466cbec80678bcce7ab"
   end
 
   def install
