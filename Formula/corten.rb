@@ -1,14 +1,14 @@
 class Corten < Formula
   desc "Rust-based file tagging system with a FUSE virtual filesystem, semantic tag taxonomy, and built-in AI auto-tagging."
   homepage "https://forge.akinus21.com/akinus/corten"
-  url "https://forge.akinus21.com/akinus/corten/releases/download/v0.0.233/corten-v0.0.233"
-  version "0.0.233"
-  sha256 "ec0708f30c98717d755e58d6f208bf7ae9708246f545273dab023c09b0f6a34c"
+  url "https://forge.akinus21.com/akinus/corten/releases/download/v0.0.234/corten-v0.0.234"
+  version "0.0.234"
+  sha256 "7549edd4f155f128d90367080ffab5f0eab9ac751e120abd21659330b313a385"
   license "MIT"
 
   bottle do
-    root_url "https://forge.akinus21.com/akinus/corten/releases/download/v0.0.233"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "e7cd706ed8dead13e62c1e7ebfd4cb1e5b898c20e083b24f505bfbb3729b5031"
+    root_url "https://forge.akinus21.com/akinus/corten/releases/download/v0.0.234"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "50b0d003b31353348411b79ae8b83afc9d7cb4363eb851163c0d947f27deb716"
     sha256 cellar: :any_skip_relocation, arm64_linux: "0000000000000000000000000000000000000000000000000000000000000000"
   end
 
