@@ -1,14 +1,14 @@
 class Iron < Formula
   desc "A GTK4 keyboard-driven web browser for BlueAK"
   homepage "https://forge.akinus21.com/akinus/Iron"
-  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.223/iron-v0.0.223"
-  version "0.0.223"
-  sha256 "f6b6fb02917083d6ae938cc2d525bd567a07a3afdbaa18dea13f7493854e101a"
+  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.224/iron-v0.0.224"
+  version "0.0.224"
+  sha256 "fd074b98c3ed075554594ccbb66ac0a008c12994a91a2964e90a21339fb0920d"
   license "MIT"
 
   bottle do
-    root_url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.223"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "da6f4598874107c18517db0d6f0b72928d7d81cb2f43bd2e06a16faf11f16f4c"
+    root_url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.224"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "7a2beec986b4fe9353ea3a4daa3548cc661fa44ff159b727c50d07d5d3b09930"
   end
 
   def install
