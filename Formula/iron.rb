@@ -17,6 +17,18 @@ class Iron < Formula
     # system path — install the entire bundle, not just the
     # binary, or iron will crash on launch missing its runtime.
     bin.install Dir["*"]
+
+    # The iron binary's RPATH includes $ORIGIN (set via patchelf
+    # in CI), so the dynamic linker should find libcef.so alongside
+    # it. As a fallback for older releases or if patchelf wasn't
+    # available, wrap the binary with a script that sets
+    # LD_LIBRARY_PATH.
+    mv bin/"iron", bin/"iron.bin"
+    (bin/"iron").write <<~SH
+      #!/bin/bash
+      export LD_LIBRARY_PATH="#{bin}:$LD_LIBRARY_PATH"
+      exec "#{bin}/iron.bin" "$@"
+    SH
   end
 
   test do
