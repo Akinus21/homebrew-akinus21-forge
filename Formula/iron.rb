@@ -12,7 +12,11 @@ class Iron < Formula
   end
 
   def install
-    bin.install "iron"
+    # CEF loads libcef.so, icudtl.dat, *.pak resources, and
+    # locale files from beside the executable, not from any
+    # system path — install the entire bundle, not just the
+    # binary, or iron will crash on launch missing its runtime.
+    bin.install Dir["*"]
   end
 
   test do
