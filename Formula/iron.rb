@@ -1,14 +1,14 @@
 class Iron < Formula
   desc "A GTK4 keyboard-driven web browser for BlueAK"
   homepage "https://forge.akinus21.com/akinus/Iron"
-  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.225/iron-v0.0.225.x86_64_linux.tar.gz"
-  version "0.0.225"
-  sha256 "459c76124926affc6e890648759a3dc6453ff797158bd703b2cc5cc89eb1bf1b"
+  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.226/iron-v0.0.226.x86_64_linux.tar.gz"
+  version "0.0.226"
+  sha256 "d1ab0b554377286062f2ab8d46e12d9260eaa8ba8b539f21b5b72c81a8e02d5e"
   license "MIT"
 
   bottle do
-    root_url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.225"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "3c234f8f5842b00367628501e1c5162a52fdcb7f1813b2062c4847fef2fa13ca"
+    root_url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.226"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "f24b7ba3e768434b3e8ea6ef96a1dfc4f4f8da0120cfed29a0cc7908abc30a03"
   end
 
   def install
@@ -18,16 +18,16 @@ class Iron < Formula
     # binary, or iron will crash on launch missing its runtime.
     bin.install Dir["*"]
 
-    # The iron binary's RPATH includes $ORIGIN (set via patchelf
-    # in CI), so the dynamic linker should find libcef.so alongside
-    # it. As a fallback for older releases or if patchelf wasn't
-    # available, wrap the binary with a script that sets
-    # LD_LIBRARY_PATH.
+    # The iron binary's RPATH includes  (set via
+    # patchelf in CI), so the dynamic linker should find
+    # libcef.so alongside it. As a fallback for older
+    # releases or if patchelf wasn't available, wrap the
+    # binary with a script that sets LD_LIBRARY_PATH.
     mv bin/"iron", bin/"iron.bin"
     (bin/"iron").write <<~SH
       #!/bin/bash
-      export LD_LIBRARY_PATH="#{bin}:$LD_LIBRARY_PATH"
-      exec "#{bin}/iron.bin" "$@"
+      export LD_LIBRARY_PATH="#{bin}:"
+      exec "#{bin}/iron.bin" ""
     SH
   end
 
