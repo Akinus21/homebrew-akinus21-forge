@@ -1,8 +1,8 @@
 class Iron < Formula
   desc "A GTK4 keyboard-driven web browser for BlueAK"
   homepage "https://forge.akinus21.com/akinus/Iron"
-  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.287/iron-v0.0.287.x86_64_linux.tar.gz"
-  version "0.0.287"
+  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.288/iron-v0.0.288.x86_64_linux.tar.gz"
+  version "0.0.288"
   sha256 "7515bf959b73b956ceb967351c7e299cbb3668a53d35f9c770eb72e00d93ced6"
   license "MIT"
 
