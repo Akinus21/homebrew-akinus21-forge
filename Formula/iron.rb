@@ -1,15 +1,11 @@
 class Iron < Formula
   desc "A GTK4 keyboard-driven web browser for BlueAK"
   homepage "https://forge.akinus21.com/akinus/Iron"
-  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.280/iron-v0.0.280"
+  url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.280/iron-v0.0.280.x86_64_linux.tar.gz"
   version "0.0.280"
   sha256 "7515bf959b73b956ceb967351c7e299cbb3668a53d35f9c770eb72e00d93ced6"
   license "MIT"
 
-  bottle do
-    root_url "https://forge.akinus21.com/akinus/Iron/releases/download/v0.0.280"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "ff29a43b5bfd9e888483acb41991467d7e9682a52b8cb5aba05769970974102e"
-  end
 
   def install
     # CEF loads libcef.so, icudtl.dat, *.pak resources, and
