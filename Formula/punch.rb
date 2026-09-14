@@ -1,8 +1,8 @@
 class Punch < Formula
   desc "Beacon CLI"
   homepage "https://forge.akinus21.com/akinus/punch"
-  url "https://forge.akinus21.com/akinus/punch/releases/download/v2378/whitelist-beacon"
-  version "2378"
+  url "https://forge.akinus21.com/akinus/punch/releases/download/v2379/whitelist-beacon"
+  version "2379"
   sha256 "6f8c7409ab9b1b9cc1aead493dd8ba539d976b4b1fa3d8b61cabb971565b13e4"
   license "MIT"
 
@@ -11,6 +11,6 @@ class Punch < Formula
   end
 
   test do
-    assert_match "whitelist-beacon", shell_output("#{bin}/punch --help")
+    assert_match "punch", shell_output("#{bin}/punch --help")
   end
 end
