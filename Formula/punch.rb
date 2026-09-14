@@ -1,13 +1,13 @@
 class Punch < Formula
   desc "Beacon CLI"
   homepage "https://forge.akinus21.com/akinus/punch"
-  url "https://forge.akinus21.com/akinus/punch/releases/download/v2379/whitelist-beacon"
-  version "2379"
-  sha256 "6f8c7409ab9b1b9cc1aead493dd8ba539d976b4b1fa3d8b61cabb971565b13e4"
+  url "https://forge.akinus21.com/akinus/punch/releases/download/v2381/punch"
+  version "2381"
+  sha256 "fb1ef69b6288e59c10c8eb638183b6b163b53002479c8108f4a66e20e2dbb198"
   license "MIT"
 
   def install
-    bin.install "whitelist-beacon" => "punch"
+    bin.install "punch"
   end
 
   test do
