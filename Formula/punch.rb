@@ -1,4 +1,4 @@
-class WhitelistBeacon < Formula
+class Punch < Formula
   desc "Beacon CLI"
   homepage "https://forge.akinus21.com/akinus/punch"
   url "https://forge.akinus21.com/akinus/punch/releases/download/v2378/whitelist-beacon"
@@ -7,10 +7,10 @@ class WhitelistBeacon < Formula
   license "MIT"
 
   def install
-    bin.install "whitelist-beacon"
+    bin.install "whitelist-beacon" => "punch"
   end
 
   test do
-    assert_match "whitelist-beacon", shell_output("#{bin}/whitelist-beacon --help")
+    assert_match "whitelist-beacon", shell_output("#{bin}/punch --help")
   end
 end
