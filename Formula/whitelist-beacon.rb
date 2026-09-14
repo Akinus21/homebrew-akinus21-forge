@@ -1,8 +1,8 @@
 class WhitelistBeacon < Formula
-  desc "Beacon CLI for whitelist.akinus21.com"
+  desc "Beacon CLI"
   homepage "https://forge.akinus21.com/akinus/punch"
-  url "https://forge.akinus21.com/akinus/punch/releases/download/v2353/whitelist-beacon"
-  version "2353"
+  url "http://10.200.200.4:3000/akinus/punch/releases/download/v2377/whitelist-beacon"
+  version "2377"
   sha256 "6f8c7409ab9b1b9cc1aead493dd8ba539d976b4b1fa3d8b61cabb971565b13e4"
   license "MIT"
 
