@@ -9,7 +9,7 @@ class Anvil < Formula
   bottle do
     root_url "https://forge.akinus21.com/akinus/anvil/releases/download/v0.0.80"
     sha256 cellar: :any_skip_relocation, x86_64_linux: "6f4b5b199468a187b00c12154d7ebc6aa67f92ac60017c1d3bb8c6dc2842d419"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "ba7fa1ab40a858706c1ef394a4e4c0b3c4ce724fad4b9398c0ba74b2ad7c7687"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "d662c4c7cf612aec2f842725b703e71bfb4ccdebb42f3b82f5e0120eedffb70d"
   end
 
   def install
